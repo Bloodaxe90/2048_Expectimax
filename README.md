@@ -1,5 +1,7 @@
 <h1 align="center">2048 with Expectimax</h1>
 
+> **Hand-coded:** I built this project without any AI-generated code.
+
 <h2>Description:</h2>
 
 <p>
